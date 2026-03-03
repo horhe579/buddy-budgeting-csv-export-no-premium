@@ -1,0 +1,33 @@
+# Database files (all SQLite files)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Export files (contains personal financial data)
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
